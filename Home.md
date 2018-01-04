@@ -10,4 +10,4 @@ Here are the instructions for the [task list](https://github.com/ionefine/Matlab
 
 On the first day of class we opened Matlab, created an m-file and set up our [git repositories](https://github.com/ionefine/Matlab-2018/wiki/Task-list-before-the-first-day-of-class). 
 
-I would like everyone to have caught up with that before Monday's class, or it is going to be increasingly difficult to catch you up.
+I would like everyone to have caught up with that before Monday's class, or it is going to be increasingly difficult to catch you up. You will need to meet with me to set up your Git repositories.
