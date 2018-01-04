@@ -4,11 +4,9 @@ Class is from 10.30 to 12.20 in GTH 079. Bring a laptop computer that runs Matla
 
 Office hours are 3-4, Mon-Wed or by arrangement. But please email me (ionefine@uw.edu) if you plan to come to office hours, or you may arrive just as I'm stumbling out for coffee. My office is Guthrie 233.
 
-It is your responsibility to come to class. The plenopto recordings should only be used if you really have no alternative  or make sure you learn the material that is taught in class in some other way.  I will put the code that I write in class on the website. I will try to record Plenopto lectures, but I don't take any responsibility for getting them to work or failed recordings.
+I will put the code that I write in class on the website and I will try (though don't guarantee) to record Plenopto lectures. Plenopto Recordings will live in Canvas under PSYCH 448 A (the class has different listings for undergrads and grads).
 
-Recording will live in Canvas under PSYCH 448 A (the class has different listings for undergrads and grads)
-
-Office hours are time for going over things that we didn't have enough time to clarify in class, or over homework problems you found difficult. They should not be used as a substitute for attending lectures.
+Office hours are a time for going over things that we didn't have enough time to clarify in class (or remained unclear), or over homework problems you found difficult. They should not be used as a substitute for attending class.
 
 Please begin by reading the [class syllabus etc.](https://github.com/ionefine/Matlab-2018/wiki/Course-objectives,-grading-etc.).
 
