@@ -14,7 +14,7 @@ Here are the instructions for the [task list](https://github.com/ionefine/Matlab
 
 On the first day of class we opened Matlab, created an m-file and set up our [git repositories](https://github.com/ionefine/Matlab-2018/wiki/Task-list-before-the-first-day-of-class). 
 
-Homework and Class Exercises
+## Homework and Class Exercises
 Both Homeworks and Class Exercises will be in the Matlab-2018 directory. 
 ClassExercise_ChapterXXX_master
 Homework_ChapterXXX_master
@@ -28,7 +28,7 @@ What's the difference between class exercises and homeworks? The difference is t
 5. Use GitKraken to PUSH to your Matlab-2018_YourName repository
 
 
-Deadlines:
+## Deadlines:
 I've organized it so we go over the exercises in class, then we have one more class {extra chance to go over material} and then the homework is due.
 
 ClassExercises_Chapter 2: Please complete before Wed class 17th Jan
