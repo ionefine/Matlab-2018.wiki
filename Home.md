@@ -31,30 +31,33 @@ What's the difference between class exercises and homeworks? The difference is t
 Deadlines:
 I've organized it so we go over the exercises in class, then we have one more class {extra chance to go over material} and then the homework is due.
 
-ClassExercises_Chapter 2: Please complete before class 17th Jan
-Homework_Chapter 2: Due Friday 19th, 9 am.
+ClassExercises_Chapter 2: Please complete before Wed class 17th Jan
+Homework_Chapter 2: Due Friday Jan 19th, 9 am.
 
-ClassExercises_Chapter 3: Please complete before class 22nd Jan
-Homework_Chapter 3:  Due Friday 25th, 9 am. 
+ClassExercises_Chapter 3: Please complete before Mon class 22nd Jan
+Homework_Chapter 3:  Due Friday Jan 25th, 9 am. 
 
-ClassExercises_Chapter 5: Please complete before class 24th Jan
-Homework_Chapter 5: Due Wednesday 21th, 9 am. 
+ClassExercises_Chapter 5: Please complete before Wed class 24th Jan
+Homework_Chapter 5: Due Wednesday Jan 31th, 9 am. 
 
-ClassExercises_Chapter 6: 
-Homework_Chapter 6: 
+ClassExercises_Chapter 6: Please complete before Mon class 29th Jan
+Homework_Chapter 6: Due Friday Feb 2nd, 9 am. 
 
-ClassExercises_Chapter 7: 
-Homework_Chapter 7: 
+ClassExercises_Chapter 7: Please complete before Wed class 31st Jan
+Homework_Chapter 7: Due Wednesday Feb 7, 9 am. 
 
-ClassExercises_Chapter 8: 
-Homework_Chapter 8: 
+ClassExercises_Chapter 8: Please complete before Mon class 5th Feb
+By this point you should have talked to me about your project
+Homework_Chapter 8: Due Friday Feb 9, 9 am. 
 
-ClassExercises_Chapter 9: 
-Homework_Chapter 9: 
+ClassExercises_Chapter 9:  Please complete before Wed class 7th Feb
+Homework_Chapter 9: Due Wednesday Feb 14, 9 am. 
 
-ClassExercises_Chapter 10: 
-Homework_Chapter 10: 
+ClassExercises_Chapter 10: Please complete before Mon class 12th Feb
+By this point you should have decided on a project
+Homework_Chapter 10: Due Friday Feb 16, 9 am. 
 
-ClassExercises_Chapter 11: 
-Homework_Chapter 11: 
+ClassExercises_Chapter 11: Please complete before Wed class 14th Feb
+Homework_Chapter 11: Due Wednesday Feb 21, 9 am. 
 
+Class Project Due March 14
