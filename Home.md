@@ -37,30 +37,24 @@ Homework_Chapter 2: Due Friday Jan 19th, 9 am.
 ClassExercises_Chapter 3: Please complete before Mon class 22nd Jan
 Homework_Chapter 3:  Due Friday Jan 25th, 9 am. 
 
-ClassExercises_Chapter 4: Please complete before Wed class 24th Jan
-Homework_Chapter 4: Due Wednesday Jan 31th, 9 am. 
+ClassExercises_Chapter 4: Please complete before Wed class 31st Jan
+Homework_Chapter 4: Due Wednesday Feb 7, 9 am. 
 
-ClassExercises_Chapter 5: Please complete before Mon class 29th Jan
-Homework_Chapter 5: Due Friday Feb 2nd, 9 am. 
-
-ClassExercises_Chapter 6: Please complete before Wed class 31st Jan
-Homework_Chapter 6: Due Wednesday Feb 7, 9 am. 
-
-ClassExercises_Chapter 7: Please complete before Mon class 5th Feb
+ClassExercises_Chapter 5: Please complete before Mon class 5th Feb
 By this point you should have talked to me about your project
-Homework_Chapter 7: Due Friday Feb 9, 9 am. 
+Homework_Chapter 5: Due Friday Feb 9, 9 am. 
 
-ClassExercises_Chapter 8:  Please complete before Wed class 7th Feb
+ClassExercises_Chapter 6:  Please complete before Wed class 7th Feb
 Homework_Chapter 8: Due Wednesday Feb 14, 9 am. 
 
-ClassExercises_Chapter 9: Please complete before Mon class 12th Feb
+ClassExercises_Chapter 6: Please complete before Mon class 12th Feb
 By this point you should have decided on a project
 Homework_Chapter 9: Due Friday Feb 16, 9 am. 
 
-ClassExercises_Chapter 10: Please complete before Wed class 14th Feb
-Homework_Chapter 10: Due Wednesday Feb 21, 9 am. 
+ClassExercises_Chapter 7: Please complete before Wed class 14th Feb
+Homework_Chapter 7: Due Wednesday Feb 21, 9 am. 
 
-ClassExercises_Chapter 11: Please complete before Mon class 19th Feb
-Homework_Chapter 11: Due Friday Feb 23, 9 am. 
+ClassExercises_Chapter 8: Please complete before Mon class 19th Feb
+Homework_Chapter 8: Due Friday Feb 23, 9 am. 
 
 Class Project Due March 14
