@@ -31,5 +31,48 @@ What's the difference between class exercises and homeworks? The difference is t
 ## Deadlines:
 I've organized it so we go over the exercises in class, then we have one more class {extra chance to go over material} and then the homework is due.
 
-![](https://github.com/ionefine/Matlab-2018/blob/master/Picture1.emf)
+CHAPTERS 10 & 11 don't have class exercises!
+
+Monday, February 05, 2018
+_Class Exercise Chapter 5_
+
+Wednesday, February 07, 2018
+Homework Chapter 4
+
+Friday, February 09, 2018
+Homework Chapter 5
+
+Monday, February 12, 2018
+_Class Exercise Chapter 6_
+
+Wednesday, February 14, 2018
+_Class Exercise Chapter 7_
+
+Friday, February 16, 2018
+Homework Chapter 6
+
+Monday, February 19, 2018
+_Class Exercise Chapter 8_
+
+Wednesday, February 21, 2018
+Homework Chapter 7
+
+Friday, February 23, 2018
+Homework Chapter 8
+
+Monday, February 26, 2018
+_Class Exercise Chapter 9_
+
+Wednesday, February 28, 2018
+
+Friday, March 02, 2018
+Homework Chapter 9
+
+Monday, March 05, 2018
+Homework Chapter 10
+
+Wednesday, March 07, 2018
+Homework Chapter 11
+
+
 Class Project Due March 14
