@@ -31,5 +31,5 @@ What's the difference between class exercises and homeworks? The difference is t
 ## Deadlines:
 I've organized it so we go over the exercises in class, then we have one more class {extra chance to go over material} and then the homework is due.
 
-
+![](https://github.com/ionefine/Matlab-2018/blob/master/Picture1.emf)
 Class Project Due March 14
