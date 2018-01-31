@@ -41,10 +41,12 @@ _ClassExercises_Chapter 4: Please complete before Wed class 31st Jan_
 **Homework_Chapter 4: Due Wednesday Feb 7, 9 am. **
 
 **ClassExercises_Chapter 5: Please complete before Mon class 5th Feb**
-**By this point you should have talked to me about your project**
+**By 5th Feb you should have talked to me about your project**
+
 Homework_Chapter 5: Due Friday Feb 9, 9 am. 
 
-ClassExercises_Chapter 6:  Please complete before Wed class 7th Feb
+**ClassExercises_Chapter 6:  Please complete before Wed class 7th Feb**
+
 Homework_Chapter 6: Due Wednesday Feb 14, 9 am. 
 
 ClassExercises_Chapter 7: Please complete before Mon class 12th Feb
