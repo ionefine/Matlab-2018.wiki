@@ -48,7 +48,7 @@ _Class Exercise Chapter 6_
 Wednesday, February 14, 2018
 _Class Exercise Chapter 7_
 
-Friday, February 16, 2018
+Friday, February 15 5pm, 2018
 Homework Chapter 6
 
 Monday, February 19, 2018
