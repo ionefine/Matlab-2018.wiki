@@ -42,36 +42,30 @@ Homework Chapter 4
 Friday, February 09, 2018
 Homework Chapter 5
 
-Friday, February 16, 2018
+Friday, February 15, 2018
 _Class Exercise Chapter 6_
 
-Wednesday, February 14, 2018
-_Class Exercise Chapter 7_
-
-Friday, February 15 5pm, 2018
+Sunday, February 17 5pm, 2018
 Homework Chapter 6
 
-Monday, February 19, 2018
+TBD
+_Class Exercise Chapter 7_
+
+
+TBD
 _Class Exercise Chapter 8_
 
-Wednesday, February 21, 2018
+TBD
 Homework Chapter 7
 
-Friday, February 23, 2018
 Homework Chapter 8
 
-Monday, February 26, 2018
 _Class Exercise Chapter 9_
 
-Wednesday, February 28, 2018
-
-Friday, March 02, 2018
 Homework Chapter 9
 
-Monday, March 05, 2018
 Homework Chapter 10
 
-Wednesday, March 07, 2018
 Homework Chapter 11
 
 
