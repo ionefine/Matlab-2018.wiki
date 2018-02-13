@@ -42,7 +42,7 @@ Homework Chapter 4
 Friday, February 09, 2018
 Homework Chapter 5
 
-Monday, February 12, 2018
+Friday, February 16, 2018
 _Class Exercise Chapter 6_
 
 Wednesday, February 14, 2018
