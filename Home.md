@@ -48,25 +48,14 @@ _Class Exercise Chapter 6_
 Sunday, February 17 5pm, 2018
 Homework Chapter 6
 
-TBD
-_Class Exercise Chapter 7_
+Before class  Monday March 5th
+Class Exercise Chapter 7
 
-
-TBD
-_Class Exercise Chapter 8_
-
-TBD
+Before class  Wed March 7th
 Homework Chapter 7
+The exercises in PlotFunkyData
 
-Homework Chapter 8
-
-_Class Exercise Chapter 9_
-
-Homework Chapter 9
-
-Homework Chapter 10
-
-Homework Chapter 11
+IGNORE CLASS EXERCISE CHAPTER 8 (which has been deleted from the github account)
 
 
 Class Project Due March 14
